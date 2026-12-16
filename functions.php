@@ -1,6 +1,6 @@
 <?php
 
-define( 'OPENLAB_VERSION', '1.8.0-1784126224424' );
+define( 'OPENLAB_VERSION', '1.8.2-beta1-1797416890953' );
 
 if ( ! defined( 'CSS_DEBUG' ) ) {
 	define( 'CSS_DEBUG', false );
